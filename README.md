@@ -1,8 +1,8 @@
 # Shradha Kharabi
 
-**AI and Data Science student and researcher** solving real-world problems through data, intelligent systems, and responsible AI.
+**AI and Data Science student ** solving real-world problems through data, intelligent systems, and responsible AI.
 
-Pune, India | B.Tech AI & Data Science, Ajeenkya D Y Patil School of Engineering (2025 – 2028) | Second Year Topper
+Pune, India | B.Tech AI & Data Science, Ajeenkya D Y Patil School of Engineering (2025 – 2028)
 
 ---
 
